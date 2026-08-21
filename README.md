@@ -11,7 +11,7 @@
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](#-license)
 
-*Built for the **AWS "Build an Always-On Agent" Weekend Challenge*** 🏆
+*Built for the **AWS "Weekend Challenge: Set Your Creative App Free*** 🏆
 
 <br>
 
